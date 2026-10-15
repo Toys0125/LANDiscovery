@@ -1,0 +1,35 @@
+{
+    "name": "BasisLanDiscovery",
+    "rootNamespace": "",
+    "references": [
+        "BasisNetworkCore",
+        "BasisNetworkServer",
+        "Basis Framework",
+        "BasisSDK",
+        "BasisDebug",
+        "BasisCommon",
+        "BasisSettings",
+        "BasisServersProvider",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro",
+        "Unity.Addressables",
+        "Unity.ResourceManager"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [
+        "WebGL"
+    ],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.basis.provider.servers",
+            "expression": "0.0.1",
+            "define": "BASIS_SERVERS_PROVIDER"
+        }
+    ],
+    "noEngineReferences": false
+}

@@ -1,0 +1,16 @@
+* text=auto
+*.cs text eol=lf
+*.json text eol=lf
+*.asmdef text eol=lf
+*.meta text eol=lf whitespace=-blank-at-eol
+*.md text eol=lf
+*.py text eol=lf
+*.ps1 text eol=lf
+*.yml text eol=lf
+
+# git archive produces an installable Unity package without maintenance tooling.
+.github export-ignore
+.gitattributes export-ignore
+.gitignore export-ignore
+.editorconfig export-ignore
+Tools~ export-ignore

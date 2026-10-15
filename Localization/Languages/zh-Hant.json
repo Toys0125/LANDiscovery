@@ -1,0 +1,18 @@
+{
+  "code": "zh-Hant",
+  "nativeName": "繁體中文",
+  "entries": [
+    {
+      "key": "menu.servers.source.lan",
+      "value": "LAN"
+    },
+    {
+      "key": "menu.servers.hostShowToLan",
+      "value": "在 LAN 上顯示"
+    },
+    {
+      "key": "menu.servers.hostShowToLan.description",
+      "value": "將此託管伺服器公告給區域網路上的 Basis 用戶端。受密碼保護的伺服器會先嘗試標準預設密碼，若遭拒絕則提示輸入密碼；密碼絕不會包含在 LAN 公告中。"
+    }
+  ]
+}

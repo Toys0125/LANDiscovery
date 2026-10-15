@@ -1,0 +1,18 @@
+{
+  "code": "it",
+  "nativeName": "Italiano",
+  "entries": [
+    {
+      "key": "menu.servers.source.lan",
+      "value": "LAN"
+    },
+    {
+      "key": "menu.servers.hostShowToLan",
+      "value": "Mostra sulla LAN"
+    },
+    {
+      "key": "menu.servers.hostShowToLan.description",
+      "value": "Pubblicizza questo server ospitato ai client Basis sulla tua rete locale. I server protetti da password provano prima la password predefinita standard, poi chiedono di inserirla se viene rifiutata; la password non viene mai inclusa negli annunci LAN."
+    }
+  ]
+}

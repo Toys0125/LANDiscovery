@@ -1,0 +1,18 @@
+{
+  "code": "es-MX",
+  "nativeName": "Español (México)",
+  "entries": [
+    {
+      "key": "menu.servers.source.lan",
+      "value": "LAN"
+    },
+    {
+      "key": "menu.servers.hostShowToLan",
+      "value": "Mostrar en LAN"
+    },
+    {
+      "key": "menu.servers.hostShowToLan.description",
+      "value": "Anuncia este servidor alojado a los clientes de Basis en tu red local. Los servidores protegidos con contraseña prueban primero la contraseña predeterminada estándar y, si se rechaza, te piden que la introduzcas; la contraseña nunca se incluye en los anuncios de LAN."
+    }
+  ]
+}

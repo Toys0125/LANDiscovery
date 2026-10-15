@@ -1,0 +1,18 @@
+{
+  "code": "fr",
+  "nativeName": "Français",
+  "entries": [
+    {
+      "key": "menu.servers.source.lan",
+      "value": "LAN"
+    },
+    {
+      "key": "menu.servers.hostShowToLan",
+      "value": "Afficher sur le LAN"
+    },
+    {
+      "key": "menu.servers.hostShowToLan.description",
+      "value": "Annoncez ce serveur hébergé aux clients Basis sur votre réseau local. Les serveurs protégés par un mot de passe essaient d'abord le mot de passe par défaut habituel, puis vous invitent à le saisir s'il est refusé ; le mot de passe n'est jamais inclus dans les annonces LAN."
+    }
+  ]
+}

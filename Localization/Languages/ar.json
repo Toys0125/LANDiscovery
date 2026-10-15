@@ -1,0 +1,18 @@
+{
+  "code": "ar",
+  "nativeName": "العربية",
+  "entries": [
+    {
+      "key": "menu.servers.source.lan",
+      "value": "LAN"
+    },
+    {
+      "key": "menu.servers.hostShowToLan",
+      "value": "إظهار على الشبكة المحلية"
+    },
+    {
+      "key": "menu.servers.hostShowToLan.description",
+      "value": "أعلن عن هذا الخادم المستضاف لعملاء Basis على شبكتك المحلية. تحاول الخوادم المحمية بكلمة مرور أولًا استخدام كلمة المرور الافتراضية القياسية، ثم تطلب منك إدخالها إذا رُفضت؛ ولا تُضمَّن كلمة المرور مطلقًا في إعلانات LAN."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "code": "de",
+  "nativeName": "Deutsch",
+  "entries": [
+    {
+      "key": "menu.servers.source.lan",
+      "value": "LAN"
+    },
+    {
+      "key": "menu.servers.hostShowToLan",
+      "value": "Im LAN anzeigen"
+    },
+    {
+      "key": "menu.servers.hostShowToLan.description",
+      "value": "Diesen gehosteten Server für Basis-Clients in deinem lokalen Netzwerk bekannt machen. Passwortgeschützte Server versuchen zuerst das übliche Standardpasswort und fordern dich bei Ablehnung zur Eingabe auf; das Passwort wird niemals in LAN-Ankündigungen übertragen."
+    }
+  ]
+}

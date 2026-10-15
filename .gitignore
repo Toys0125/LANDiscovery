@@ -1,0 +1,36 @@
+# Unity project artifacts (if this package is opened in a test project).
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]in/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+Recordings/
+Artifacts~/
+TestResults/
+
+# IDE and operating-system files.
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.suo
+*.pidb
+*.opendb
+*.VC.db
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# Local configuration and archives; Unity .meta files remain tracked.
+.env
+.env.*
+*.zip
+*.unitypackage

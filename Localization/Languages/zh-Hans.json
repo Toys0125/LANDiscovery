@@ -1,0 +1,18 @@
+{
+  "code": "zh-Hans",
+  "nativeName": "简体中文",
+  "entries": [
+    {
+      "key": "menu.servers.source.lan",
+      "value": "LAN"
+    },
+    {
+      "key": "menu.servers.hostShowToLan",
+      "value": "在 LAN 上显示"
+    },
+    {
+      "key": "menu.servers.hostShowToLan.description",
+      "value": "将此托管服务器公布给本地网络上的 Basis 客户端。受密码保护的服务器会先尝试标准默认密码，如果被拒绝则提示输入密码；密码绝不会包含在 LAN 公告中。"
+    }
+  ]
+}

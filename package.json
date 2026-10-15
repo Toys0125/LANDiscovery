@@ -1,0 +1,41 @@
+{
+  "name": "com.basis.landiscovery",
+  "version": "0.1.0",
+  "displayName": "Basis LAN Discovery",
+  "unity": "6000.7",
+  "unityRelease": "0b4",
+  "description": "Finds Basis servers on your local network. Servers on the same LAN appear in the Servers panel by themselves, with no address to type, and a hosted session can be shown to the LAN from the host settings. Uses mDNS/DNS-SD. Install it into the Unity project to browse and announce, and into a Basis Server through the Basis Package Manager to announce dedicated servers.",
+  "author": {
+    "name": "Toys0125",
+    "url": "https://github.com/Toys0125"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Toys0125/LANDiscovery.git"
+  },
+  "documentationUrl": "https://github.com/Toys0125/LANDiscovery#readme",
+  "changelogUrl": "https://github.com/Toys0125/LANDiscovery/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/Toys0125/LANDiscovery/blob/main/LICENSE",
+  "keywords": ["basis", "lan", "mdns", "discovery", "networking", "multiplayer"],
+  "basis": {
+    "from": "2026-10-14",
+    "channels": ["experimental"]
+  },
+  "vpmDependencies": {
+    "com.basis.framework": "0.0.1",
+    "com.basis.server": "1.0.0",
+    "com.basis.provider.servers": "0.0.1",
+    "nuget.meamod.dns": "1.0.71"
+  },
+  "basisServer": {
+    "modules": [
+      { "path": "Runtime/Network", "assembly": "BasisNetworkServer" },
+      { "path": "Server~/BasisNetworkServer", "assembly": "BasisNetworkServer" },
+      { "path": "Server~/BasisServerTests", "assembly": "BasisServerTests" }
+    ],
+    "nuget": {
+      "MeaMod.DNS": "1.0.71"
+    }
+  }
+}

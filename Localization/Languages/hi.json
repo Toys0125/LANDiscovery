@@ -1,0 +1,18 @@
+{
+  "code": "hi",
+  "nativeName": "हिन्दी",
+  "entries": [
+    {
+      "key": "menu.servers.source.lan",
+      "value": "LAN"
+    },
+    {
+      "key": "menu.servers.hostShowToLan",
+      "value": "LAN पर दिखाएँ"
+    },
+    {
+      "key": "menu.servers.hostShowToLan.description",
+      "value": "अपने स्थानीय नेटवर्क पर Basis क्लाइंट को इस होस्ट किए गए सर्वर का विज्ञापन करें। पासवर्ड-सुरक्षित सर्वर पहले मानक डिफ़ॉल्ट पासवर्ड आज़माते हैं, और उसके अस्वीकार होने पर पासवर्ड दर्ज करने के लिए कहते हैं; LAN घोषणाओं में पासवर्ड कभी शामिल नहीं किया जाता।"
+    }
+  ]
+}

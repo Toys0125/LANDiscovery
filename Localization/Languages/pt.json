@@ -1,0 +1,18 @@
+{
+  "code": "pt",
+  "nativeName": "Português",
+  "entries": [
+    {
+      "key": "menu.servers.source.lan",
+      "value": "LAN"
+    },
+    {
+      "key": "menu.servers.hostShowToLan",
+      "value": "Mostrar na LAN"
+    },
+    {
+      "key": "menu.servers.hostShowToLan.description",
+      "value": "Anuncie este servidor hospedado aos clientes Basis na sua rede local. Servidores protegidos por senha tentam primeiro a senha padrão e, se ela for rejeitada, solicitam que você a insira; a senha nunca é incluída nos anúncios da LAN."
+    }
+  ]
+}

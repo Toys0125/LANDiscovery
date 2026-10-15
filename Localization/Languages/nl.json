@@ -1,0 +1,18 @@
+{
+  "code": "nl",
+  "nativeName": "Nederlands",
+  "entries": [
+    {
+      "key": "menu.servers.source.lan",
+      "value": "LAN"
+    },
+    {
+      "key": "menu.servers.hostShowToLan",
+      "value": "Op LAN tonen"
+    },
+    {
+      "key": "menu.servers.hostShowToLan.description",
+      "value": "Adverteer deze gehoste server aan Basis-clients op je lokale netwerk. Servers met wachtwoord proberen eerst het standaardwachtwoord en vragen je daarna om het wachtwoord als dat wordt geweigerd; het wachtwoord wordt nooit opgenomen in LAN-aankondigingen."
+    }
+  ]
+}

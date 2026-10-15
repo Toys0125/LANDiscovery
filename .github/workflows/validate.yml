@@ -1,0 +1,72 @@
+name: Validate package
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  workflow_call:
+    inputs:
+      ref:
+        description: Package ref to validate
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref || github.ref }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate package metadata, assets and translations
+        run: python 'Tools~/validate_package.py'
+
+  server:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: package
+          ref: ${{ inputs.ref || github.ref }}
+      - name: Check out compatible Basis source
+        uses: actions/checkout@v4
+        with:
+          repository: BasisVR/Basis
+          # experimental-branch-major-changes, 2026-10-14 UTC; update deliberately after testing.
+          ref: 79aac88f38fe2366ff8cbc239742a7f419ffa409
+          path: basis
+          sparse-checkout: |
+            Basis Server
+            Basis/ProjectSettings
+      - name: Check out Basis Package Manager
+        uses: actions/checkout@v4
+        with:
+          repository: BasisVR/BasisPackageManager
+          ref: 29f403f5408819da96d1926a2ff9518bf134f31f
+          path: package-manager
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            9.0.x
+            10.0.x
+      - name: Build and test the server integration
+        shell: pwsh
+        run: ./package/Tools~/Test-Server.ps1 -BasisRoot ./basis -PackageManagerRoot ./package-manager
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: server-tests-${{ matrix.os }}
+          path: package/Artifacts~/test-results/*.trx
+          if-no-files-found: ignore

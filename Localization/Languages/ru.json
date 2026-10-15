@@ -1,0 +1,18 @@
+{
+  "code": "ru",
+  "nativeName": "Русский",
+  "entries": [
+    {
+      "key": "menu.servers.source.lan",
+      "value": "LAN"
+    },
+    {
+      "key": "menu.servers.hostShowToLan",
+      "value": "Показывать в LAN"
+    },
+    {
+      "key": "menu.servers.hostShowToLan.description",
+      "value": "Объявляйте этот сервер клиентам Basis в вашей локальной сети. Серверы, защищённые паролем, сначала пробуют стандартный пароль по умолчанию, затем запрашивают его, если он отклонён; пароль никогда не включается в объявления LAN."
+    }
+  ]
+}

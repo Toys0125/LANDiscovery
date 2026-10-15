@@ -1,0 +1,18 @@
+{
+  "code": "ja",
+  "nativeName": "日本語",
+  "entries": [
+    {
+      "key": "menu.servers.source.lan",
+      "value": "LAN"
+    },
+    {
+      "key": "menu.servers.hostShowToLan",
+      "value": "LANに公開"
+    },
+    {
+      "key": "menu.servers.hostShowToLan.description",
+      "value": "このホストサーバーをローカルネットワーク上のBasisクライアントに公開します。パスワードで保護されたサーバーでは、まず標準のデフォルトパスワードを試し、拒否された場合は入力を求めます。パスワードがLAN告知に含まれることはありません。"
+    }
+  ]
+}
