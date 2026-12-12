@@ -25,7 +25,7 @@ def validate(tag=None):
     require(re.fullmatch(r"\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?", version), "Invalid version")
     if tag:
         require(tag == f"v{version}", f"Tag {tag} does not match package version {version}")
-    require(package["basis"]["channels"] == ["experimental"], "Verify Basis channel compatibility")
+    require(package["basis"]["channels"] == ["developer", "experimental"], "Verify Basis channel compatibility")
 
     modules = package["basisServer"]["modules"]
     for module in modules:
