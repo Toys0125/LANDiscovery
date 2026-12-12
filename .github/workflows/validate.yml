@@ -43,8 +43,8 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: BasisVR/Basis
-          # experimental-branch-major-changes, 2026-10-14 UTC; update deliberately after testing.
-          ref: 79aac88f38fe2366ff8cbc239742a7f419ffa409
+          # developer, 2026-12-12; update deliberately after testing.
+          ref: 6596d67f491184fe87c99151959b3e194b7c3f46
           path: basis
           sparse-checkout: |
             Basis Server

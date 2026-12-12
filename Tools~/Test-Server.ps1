@@ -17,7 +17,7 @@ $ResultsDirectory = [IO.Path]::GetFullPath($ResultsDirectory)
 $serverRoot = Join-Path $BasisRoot 'Basis Server'
 $targets = Join-Path $serverRoot 'Directory.Build.targets'
 if (-not (Test-Path -LiteralPath $targets)) {
-    throw 'This Basis checkout lacks server package support. Use experimental-branch-major-changes.'
+    throw 'This Basis checkout lacks server package support. Use developer from October 16, 2026 or later.'
 }
 
 function Invoke-Dotnet {

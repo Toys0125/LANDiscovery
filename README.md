@@ -28,10 +28,11 @@ into the Unity client and into the server.
 
 ### Requirements
 
-- Basis **`experimental-branch-major-changes`**, dated October 14, 2026 (UTC) or later.
-  This release requires package, server lifecycle and Servers panel hooks that are not yet on
-  `developer` or the LTS branches. Verified against Basis commit
-  [`79aac88f38fe2366ff8cbc239742a7f419ffa409`](https://github.com/BasisVR/Basis/commit/79aac88f38fe2366ff8cbc239742a7f419ffa409).
+- Basis **`developer`** from October 16, 2026 or later, when the experimental branch's package,
+  server lifecycle and Servers panel hooks were merged into it, or the experimental branch from
+  October 14, 2026 (UTC). The LTS branches don't have these hooks yet. Verified against Basis
+  `developer` commit
+  [`6596d67f491184fe87c99151959b3e194b7c3f46`](https://github.com/BasisVR/Basis/commit/6596d67f491184fe87c99151959b3e194b7c3f46).
 - Unity **6000.7.0b4** or later, matching the version required by your Basis checkout.
 - The Basis packages and MeaMod.DNS listed in `vpmDependencies` in `package.json`, already embedded
   in a compatible Basis checkout. Unity's Package Manager does not resolve `vpmDependencies`;
@@ -45,7 +46,7 @@ In Unity, open **Window > Package Management > Package Manager**, choose **Insta
 git URL** (or **Add package from git URL**), and paste:
 
 ```text
-https://github.com/Toys0125/LANDiscovery.git#v0.1.0
+https://github.com/Toys0125/LANDiscovery.git#v0.1.1
 ```
 
 The package is at the repository root; no `?path=` is needed. Install the package on every client
@@ -56,7 +57,7 @@ By hand, Unity: add it to `Basis/Packages/manifest.json` by its git URL, or from
 `file:` path (relative to `Basis/Packages`):
 
 ```json
-"com.basis.landiscovery": "https://github.com/Toys0125/LANDiscovery.git#v0.1.0"
+"com.basis.landiscovery": "https://github.com/Toys0125/LANDiscovery.git#v0.1.1"
 ```
 
 ### Dedicated server
@@ -65,7 +66,7 @@ Install it with the Basis Package Manager's Server tab, or from the command line
 example path with the root of your Basis repository (the folder containing `Basis Server`):
 
 ```
-basispm --project "C:/path/to/Basis" server-install https://github.com/Toys0125/LANDiscovery.git#v0.1.0
+basispm --project "C:/path/to/Basis" server-install https://github.com/Toys0125/LANDiscovery.git#v0.1.1
 basispm --project "C:/path/to/Basis" server-build
 ```
 

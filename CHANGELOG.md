@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 - 2026-12-12
+
+- Declare compatibility with Basis's developer branch, which has had everything this package
+  needs since the experimental branch was merged into it on October 16, 2026.
+- Run the server integration CI against Basis developer.
+
 ## 0.1.0 - 2026-10-15
 
 - Import the standalone LAN discovery package, preserving its Unity asset GUIDs and MIT notices.

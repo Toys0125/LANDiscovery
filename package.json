@@ -1,6 +1,6 @@
 {
   "name": "com.basis.landiscovery",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "displayName": "Basis LAN Discovery",
   "unity": "6000.7",
   "unityRelease": "0b4",
@@ -20,7 +20,7 @@
   "keywords": ["basis", "lan", "mdns", "discovery", "networking", "multiplayer"],
   "basis": {
     "from": "2026-10-14",
-    "channels": ["experimental"]
+    "channels": ["developer", "experimental"]
   },
   "vpmDependencies": {
     "com.basis.framework": "0.0.1",
